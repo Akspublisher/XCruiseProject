@@ -1,0 +1,289 @@
+* {
+    margin: 0px;
+}
+/* mobile :first */
+body{
+    color: white;
+    font-family: sans-serif, Arial, Helvetica ;
+   
+}
+.navbar{
+    height: 100px;
+    background-color: rgb(0, 0, 51);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+.logo img {
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+}
+.menu ul {
+    width: 250px;
+    display: flex;
+    justify-content: space-around;
+}
+.menu ul li {
+    list-style: none;
+}
+.menu ul li a {
+    color: white;
+}
+.hero {
+    background-image: url(https://raw.githubusercontent.com/Mohak-Trivedi/xcruise-assets/refs/heads/master/hero-cruise.png);
+    background-size: cover;
+    background-position: center;
+    height: 400px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 5px;
+}
+.hero button {
+  background-color: #fc8d1e;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+}
+.hero h4 {
+    padding: 5px;
+}
+.discover {
+    margin-top: 15px;
+    color: black;
+    width: 90%;
+    margin-left:  auto;
+    margin-right: auto;
+}
+.heading {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+.discover-content p{
+    margin-top: 10px;
+}
+
+.discover-line {
+    background-color: orange;
+    height: 70px;
+    width: 3px;
+  }
+
+
+.popular {
+    display: flex;
+    flex-direction: column;  
+    align-items: center; 
+}
+.pills {
+    display: flex;
+    flex-direction: column;
+    padding: 5px; 
+    gap: 10px;  
+}
+.pills div{
+    gap: 5px;
+}
+.shadow  {
+    display: flex;
+    padding: 5px;
+    
+}
+.shadow p {
+    padding: 5px;
+}
+.popular img {
+    width: 25px;
+    height: 25px;
+    border-radius: 100px;
+}
+
+.shadow {
+    box-shadow:rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    border-radius: 10px;
+}
+.banner {
+    background-image: url(https://raw.githubusercontent.com/Mohak-Trivedi/xcruise-assets/refs/heads/master/caribbean-cruise.png);
+    height: 200px;
+    color: white;
+    text-align:start;
+    position: relative;
+}
+.banner span {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    padding: 10px;
+    z-index: 2;
+  }
+  .card-bookmark {
+    width: 50px;
+    position: absolute;
+    background-color: rgb(0, 0, 0, 0.3);
+    right: 0px;
+    top: 0px;
+    border-radius: 50%;
+  }
+.cards {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    max-width: 100%;
+    padding-top: 20px;
+    gap: 10px;
+    color: white;
+}
+.card{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+.card-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.text1{
+    position: absolute;
+    color: white;
+    bottom: 0px;
+    padding: 10px;
+}
+.text1 a{
+    color: white;
+    padding: auto;
+    padding: 10px;
+}
+#contact {
+    color: black;
+    text-align: center;    
+}
+#contact h3 {
+    text-decoration: underline;
+}
+.contact-line {
+    background-color: orange;
+    width: 80px;
+    height: 2px;
+    margin-top: 2px;
+    margin-bottom: 20px;
+    text-align: center;
+    justify-content: center;
+  }
+.contact_info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.contact_info div{
+    width: 20rem;
+    border: 2px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+
+}
+.footer-info {
+    width: 90%;
+    margin: auto;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.footer-info h2{
+    color: rgb(160, 52, 16);
+    padding-top: 15px;
+    margin-left: 35px;
+    padding-bottom: 10px;
+}
+.footer-info ul {
+    color: white;
+    list-style: none;
+}
+.footer-info ul li {
+    text-align: left;
+    padding: 5px;
+}
+.social-icons img{
+    width: 25px;
+    height: 25px;
+}
+@media (min-width: 480px) and (max-width: 768px){
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        max-width: 100%;
+        padding-top: 20px;
+        gap: 10px;
+        color: white;
+    }   
+}
+@media (min-width: 768px) {
+    .navbar {
+        flex-direction: row;
+     }
+     .discover-line {
+        background-color: orange;
+        height: 70px;
+        width: 3px;
+    }
+    .heading {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+      }
+      .popular {
+        display: flex;  
+        flex-direction: row;
+        align-items: center; 
+    }
+    .pills {
+        display: flex;
+        flex-direction: row;
+        padding: 5px; 
+        gap: 10px;  
+    }
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        max-width: 100%;
+        padding-top: 20px;
+        gap: 10px;
+        color: white;
+}
+.contact_info {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.contact_info div{
+    width: 40rem;
+    border: 2px solid black;
+
+}
+.footer-info {
+    width: 90%;
+    margin: auto;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+}
